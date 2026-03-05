@@ -1,0 +1,8 @@
+# 私人/敏感文件
+.openclaw/
+memory/
+
+# 系统文件
+.DS_Store
+*.swp
+*~
